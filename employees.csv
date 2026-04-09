@@ -1,0 +1,14 @@
+Id,firstName,lastName,salary,managerId
+123,Joe,Doe,60000,
+124,Martin,Chekov,45000,123
+125,Bob,Ronstad,47000,123
+300,Alice,Hasacat,50000,124
+301,Brett,Hardleaf,34000,300
+302,Sara,Connor,60000,124
+303,Tom,Hardy,29000,125
+304,John,Smith,28000,125
+305,Emma,Brown,27000,303
+306,Liam,Jones,26000,305
+307,Noah,Davis,25000,306
+308,Olivia,Miller,24000,307
+
