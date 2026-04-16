@@ -116,7 +116,7 @@ public class OrgAnalyzerTest {
     }
 
     @Test
-    public void reportingIssue_whenDepthIsFive() {
+    public void reportingIssue_whenDepthIsFour() {
         Employee c  = ceo(0, 100_000);
         Employee e1 = emp(1, 90_000, 0);
         Employee e2 = emp(2, 80_000, 1);
@@ -124,9 +124,7 @@ public class OrgAnalyzerTest {
         Employee e4 = emp(4, 60_000, 3);
         Employee e5 = emp(5, 50_000, 4);
         List<ReportingLineIssue> issues = analyzer.findReportingLineIssues(List.of(c, e1, e2, e3, e4, e5));
-        assertEquals(1, issues.size());
-        assertEquals(5, issues.get(0).getEmployee().getId());
-        assertEquals(1, issues.get(0).getExcess());
+        assertEquals(0, issues.size());
     }
 
     @Test

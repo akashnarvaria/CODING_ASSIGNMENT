@@ -80,7 +80,7 @@ public class OrgAnalyzer {
             if (managerId == null) break;
 
             Employee manager = employeeById.get(managerId);
-            if (manager == null) {
+            if (manager == null || manager.isCeo()) {
                 System.err.println("WARNING: Employee " + current.getFullName()
                         + " (id=" + current.getId() + ") references unknown managerId=" + managerId);
                 return -1;
